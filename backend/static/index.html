@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Password Strength Checker</h1>
+            <p>Ensure your passwords are secure with our instant checker</p>
+            <button class="cta" onclick="scrollToChecker()">Check Now</button>
+        </div>
+    </section>
+    
+    <section id="checker" class="checker-section">
+        <h2>Enter Your Password</h2>
+        <div class="password-container">
+            <input type="password" id="password" placeholder="Enter password" class="password-input">
+            <span id="eye-icon" class="eye-icon">👁️</span>
+        </div>
+        <button class="cta" onclick="checkPassword()">Check Strength</button>
+        <button class="cta" onclick="checkAgain()">Check Again</button>
+        <textarea readonly id="result"></textarea>
+    </section>
+    
+    <footer>
+        <div class="footer-container">
+            <img src="/static/icon.png" class="footer-logo">
+            <div class="footer-contact">
+                <p> Okafor Daniel Chinedu 230591132 <br>
+                    Oke Joseph Damilare 230591133 <br> 
+                    Oke Mayowa Opemipo 230591134 <br>
+                    Okechukwu Goodluck Ebubechukwu 230591135 <br>
+                    Okereke Henry Marvelous 230591136
+                </p>
+            <div class="footer-bottom">&copy; 2025 PasswordChecker. All Rights Reserved.</div>
+        </div>
+    </footer>
+    <script src="/static/script.js"></script>
+</body>
+</html>
